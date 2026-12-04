@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huokaing Thara Football Club</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <h1><i class="fa-solid fa-shield-halved"></i> Huokaing Thara FC</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li>
+                        <a href="index.html" class="active en-text">Home</a>
+                        <a href="index.html" class="active kh-text" style="display:none;">ទំព័រដើម</a>
+                    </li>
+                    <li>
+                        <a href="about.html" class="en-text">About Us</a>
+                        <a href="about.html" class="kh-text" style="display:none;">អំពីយើង</a>
+                    </li>
+                    <li>
+                        <a href="leadership.html" class="en-text">Leadership</a>
+                        <a href="leadership.html" class="kh-text" style="display:none;">ថ្នាក់ដឹកនាំ</a>
+                    </li>
+                    <li>
+                        <a href="squad.html" class="en-text">Squad</a>
+                        <a href="squad.html" class="kh-text" style="display:none;">កីឡាករ</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="en-text">Contact</a>
+                        <a href="contact.html" class="kh-text" style="display:none;">ទំនាក់ទំនង</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="lang-switch">
+                <button id="lang-btn" onclick="toggleLanguage()">🇰🇭 ខ្មែរ</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge en-text">Official Club Portal</span>
+            <span class="badge kh-text" style="display:none;">គេហទំព័រផ្លូវការរបស់ក្លឹប</span>
+
+            <h2 class="en-text">HUOKAING THARA FOOTBALL CLUB</h2>
+            <h2 class="kh-text" style="display:none;">ក្លឹបបាល់ទាត់ ហួកាំង ថារ៉ា</h2>
+
+            <p class="motto-text en-text">"Sport lives in peace, and sport is for health."</p>
+            <p class="motto-text kh-text" style="display:none;">«កីឡារស់នៅក្នុងសន្តិភាព ហើយកីឡានាំមកនូវសុខភាព»</p>
+
+            <div class="hero-buttons">
+                <a href="#club-highlights" class="btn btn-primary en-text">Club Highlights</a>
+                <a href="#club-highlights" class="btn btn-primary kh-text" style="display:none;">ចំណុចសំខាន់របស់ក្លឹប</a>
+                <a href="https://t.me/huokaingthara" target="_blank" class="btn btn-secondary">
+                    <i class="fa-brands fa-telegram"></i> Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Club Highlights -->
+    <section id="club-highlights" class="container section">
+        <h3 class="section-title en-text">Coaching, Squad & Training Ground</h3>
+        <h3 class="section-title kh-text" style="display:none;">ការបង្វឹក ក្រុមកីឡាករ និងទីលានហ្វឹកហាត់</h3>
+
+        <div class="card-grid">
+            <div class="info-card">
+                <div class="info-icon"><i class="fa-solid fa-user-tie"></i></div>
+                <h4 class="en-text">Head Coach: Mr. Seng Chhat</h4>
+                <h4 class="kh-text" style="display:none;">គ្រូបង្វឹក ៖ លោក សេង ឆាត</h4>
+                <p class="en-text">Recovering from temporary health issues, supported by Interim Coach & Founder Mr. Huokaing Thara.</p>
+                <p class="kh-text" style="display:none;">កំពុងសម្រាកព្យាបាលសុខភាពបណ្តោះអាសន្ន ដោយមានគ្រូបង្វឹកបណ្តោះអាសន្ន និងស្ថាបនិក លោក ហួកាំង ថារ៉ា ដឹកនាំបន្ត។</p>
+            </div>
+
+            <div class="info-card featured-card">
+                <div class="info-icon"><i class="fa-solid fa-users"></i></div>
+                <h4 class="en-text">22-Player Squad</h4>
+                <h4 class="kh-text" style="display:none;">ក្រុមកីឡាករ ២២ រូប</h4>
+                <p class="en-text">Open to male and female players building fitness, discipline, and match readiness.</p>
+                <p class="kh-text" style="display:none;">បើកទទួលកីឡាករ និងកីឡាការិនី កសាងកាយសម្បទា វិន័យ និងការត្រៀមខ្លួនប្រកួត។</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <h4 class="en-text">Olympic Stadium, Phnom Penh</h4>
+                <h4 class="kh-text" style="display:none;">ពហុកីឡាដ្ឋានអូឡាំពិក ភ្នំពេញ</h4>
+                <p class="en-text">Training and trials take place at Olympic Stadium, directly across from the old court building.</p>
+                <p class="kh-text" style="display:none;">ការហ្វឹកហាត់ និងការសាកល្បងធ្វើឡើងនៅ ពហុកីឡាដ្ឋានអូឡាំពិក ទល់មុខតុលាការចាស់។</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h3>Huokaing Thara FC</h3>
+                <p class="en-text">Official Website: <a href="https://tharahuokaing.github.io/huokaingthara_football_club/" target="_blank">tharahuokaing.github.io/huokaingthara_football_club/</a></p>
+                <p class="kh-text" style="display:none;">គេហទំព័រផ្លូវការ៖ <a href="https://tharahuokaing.github.io/huokaingthara_football_club/" target="_blank">tharahuokaing.github.io/huokaingthara_football_club/</a></p>
+            </div>
+            <div>
+                <h3 class="en-text">Social Media</h3>
+                <h3 class="kh-text" style="display:none;">បណ្តាញសង្គម</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=61595626480906" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://t.me/huokaingthara" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Huokaing Thara Football Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
